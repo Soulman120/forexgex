@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>FX Gamma</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ForexGex</title>
 <meta name="claude:search" content="Dashboard of EURUSD, USDJPY, GBPUSD, AUDUSD and USDCAD option gamma by strike, with calls and puts as mirrored bars. Pick a pair and days to expiry, including 0DTE or one exact date, then move between five sections: Chart, Magnets, Volume, Orders and More. Also known as a GEX or gamma exposure chart.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
 <style>
@@ -39,7 +39,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding-
 .mr{grid-template-columns:20px minmax(0,1fr) auto;gap:8px 8px;padding:14px 0}.mr .st small{display:inline;margin-left:8px}.mr .pc{font-size:23px}.mr .bd{grid-column:1/-1;grid-row:2}
 table{font-size:14px}th,td{padding-right:12px}footer{padding-bottom:calc(80px + env(safe-area-inset-bottom))}}
 </style></head><body>
-<header><div class="w"><strong>FX Gamma</strong><nav id="nav" aria-label="Sections"></nav><button id="theme">Light / dark</button></div></header>
+<header><div class="w"><strong>ForexGex</strong><nav id="nav" aria-label="Sections"></nav><button id="theme">Light / dark</button></div></header>
 <main class="w"><div id="pairs" role="group" aria-label="Currency pair"></div><div class="ctl" id="ctl"><div id="dte" role="group" aria-label="Days to expiry"></div><select id="date" aria-label="Pick one expiry date"></select></div><p id="old" hidden>This page is more than a day old, so the DTE labels are out of date.</p><div id="view"></div></main>
 <footer><div class="w" id="foot"></div></footer><div id="tip"></div>
 <script>

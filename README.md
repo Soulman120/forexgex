@@ -1,4 +1,4 @@
-# FX Gamma
+# ForexGex
 
 Option gamma, volume and open interest by strike for EURUSD, USDJPY, GBPUSD, AUDUSD and USDCAD, from public DTCC trade reports.
 
