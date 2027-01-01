@@ -1,5 +1,7 @@
 # ForexGex
 
+Live at https://soulman120.github.io/forexgex/
+
 Option gamma, volume and open interest by strike for EURUSD, USDJPY, GBPUSD, AUDUSD and USDCAD, from public DTCC trade reports.
 
 The site rebuilds every weekday morning through GitHub Actions (`.github/workflows/update.yml`).
