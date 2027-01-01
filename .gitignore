@@ -1,0 +1,6 @@
+__pycache__/
+public/
+dashboard.html
+data/market.json
+data/tests.json
+*.tmp
